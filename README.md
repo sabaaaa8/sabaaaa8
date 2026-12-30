@@ -1,7 +1,7 @@
 
 
 <h1 align="center">Hi 👋, I'm Sabahat Kazi</h1>
-<h3 align="center">Developer | Cybersecurity</h3>
+<h3 align="center">Developer | Data Analyst</h3>
 
 
 ###
@@ -11,7 +11,7 @@
 ###
 - 🔭 I’m currently working on **Python Projects**
   
-- 🌱 I’m currently learning **Cybersecurity**
+- 🌱 I’m currently learning **AI & Machine Learning**
 
 - 💬 Ask me about **Python ,Java,HTML,CSS,SQL**  
 
